@@ -1,0 +1,22 @@
+[package]
+name = "rmor"
+version = "0.1.0"
+edition = "2024"
+description = "Secure web fetch MCP server with prompt injection detection"
+license = "MIT"
+
+[[bin]]
+name = "rmor"
+path = "src/main.rs"
+
+[dependencies]
+rmcp = { version = "0.16", features = ["macros", "server", "transport-io"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+fast_html2md = "0.0.48"
