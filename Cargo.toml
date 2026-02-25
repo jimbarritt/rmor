@@ -3,7 +3,11 @@ name = "rmor"
 version = "0.1.0"
 edition = "2024"
 description = "Secure web fetch MCP server with prompt injection detection"
+homepage = "https://github.com/jimbarritt/rmor"
+repository = "https://github.com/jimbarritt/rmor"
 license = "MIT"
+keywords = ["mcp", "security", "prompt-injection", "web-fetch", "agent"]
+categories = ["command-line-utilities", "development-tools"]
 
 [[bin]]
 name = "rmor"
