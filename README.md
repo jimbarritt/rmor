@@ -74,7 +74,7 @@ You can exercise the MCP handshake directly over stdio:
 
 ```sh
 printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"0.1"}}}\n' \
-  | ./target/debug/rmor
+  | ./target/debug/rmor 2>/dev/null
 ```
 
 Expected output:
